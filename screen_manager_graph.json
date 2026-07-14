@@ -1,0 +1,50 @@
+{
+	"connections": [
+		{
+			"from_node": "Start",
+			"from_port": 0,
+			"to_node": "Screen_1",
+			"to_port": 0
+		},
+		{
+			"from_node": "Screen_1",
+			"from_port": 0,
+			"to_node": "End",
+			"to_port": 0
+		}
+	],
+	"end": {
+		"position": [
+			1280.0,
+			220.0
+		]
+	},
+	"nodes": [
+		{
+			"name": "Screen_1",
+			"position": [
+				660.0,
+				140.0
+			],
+			"scene": "res://scene/test_scene_2.tscn",
+			"signals": [
+				"press_btn_2"
+			]
+		}
+	],
+	"scroll_offset": [
+		-449.0,
+		-432.0
+	],
+	"start": {
+		"position": [
+			80.0,
+			140.0
+		],
+		"scene": "res://scene/test_scene_1.tscn",
+		"signals": [
+			"press_btn_1"
+		]
+	},
+	"version": 1
+}
